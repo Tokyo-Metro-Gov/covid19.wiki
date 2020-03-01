@@ -9,6 +9,7 @@
 |[mikkame(Solo)](https://github.com/mikkame) | Backend |
 |[Hiroaki Ishii](https://twitter.com/hiroishi0422) | Translation |
 |[osoken](https://github.com/osoken) | Coding |
+|[yokinist](https://github.com/yokinist) | Frontend |
 
 ご協力に感謝です！！！
 
