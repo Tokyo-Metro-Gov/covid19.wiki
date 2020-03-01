@@ -7,7 +7,7 @@
 |[Kenshiro Fujii(Cookpad Inc.)](https://twitter.com/kenshir0f) | UI Design / Frontend |
 |[Kazuki Imamura(Code for CAT)](https://code4cat.org/) | Coding |
 |[mikkame(Solo)](https://github.com/mikkame) | Backend |
-|[Hiroaki Ishii(Solo)](https://twitter.com/hiroishi0422) | Translation |
+|[Hiroaki Ishii](https://twitter.com/hiroishi0422) | Translation |
 ご協力に感謝です！！！
 
 ![nyan](https://i.gyazo.com/f04e7468ea6e4bb6e87f6817fea980f9.gif)
