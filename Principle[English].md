@@ -9,8 +9,8 @@ version 1.0, 2020/3/3
 
 ## User perspective
 
-* We will put importance on UX (User Experience), to make information easy to understand.
-* We will make decisions based on the evidence using numerical analysis such as access analysis, search keyword analysis, and SNS traffic analysis.
+* We will put importance on UX (User Experience)in order to make information easy to understand.
+* We will make decisions based on the evidence using numerical analysis such as access analysis, search keyword analysis, and SNS analysis.
 
 ## No one left behind
 
