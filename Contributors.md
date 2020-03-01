@@ -8,6 +8,7 @@
 |[Kazuki Imamura(Code for CAT)](https://code4cat.org/) | Coding |
 |[mikkame(Solo)](https://github.com/mikkame) | Backend |
 |[Hiroaki Ishii](https://twitter.com/hiroishi0422) | Translation |
+|[osoken](https://github.com/osoken) | Coding |
 ご協力に感謝です！！！
 
 ![nyan](https://i.gyazo.com/f04e7468ea6e4bb6e87f6817fea980f9.gif)
