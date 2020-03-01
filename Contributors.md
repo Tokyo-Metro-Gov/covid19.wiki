@@ -5,6 +5,7 @@
 |[Hal Seki(Code for Japan)](https://github.com/halsk) | Project facilitation |
 |[Yu Uno(Cookpad Inc.)](https://twitter.com/saladdays) | UI/UX Design |
 |[Kenshiro Fujii(Cookpad Inc.)](https://twitter.com/kenshir0f) | UI Design / Frontend |
+|[Kazuki Imamura(Code for CAT)](https://code4cat.org/) | Coding |
 
 ご協力に感謝です！！！
 
