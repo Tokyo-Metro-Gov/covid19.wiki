@@ -1,1 +1,1 @@
-Welcome to the covid19 wiki!
+[Principle/行動原則](Principle)
