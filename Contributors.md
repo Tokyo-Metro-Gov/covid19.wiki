@@ -4,6 +4,7 @@
 | --- | --- | 
 |[Hal Seki(Code for Japan)](https://github.com/halsk) | Project facilitation |
 |[Yu Uno(Cookpad Inc.)](https://twitter.com/saladdays) | UI/UX Design |
+|[Kenshiro Fujii(Cookpad Inc.)](https://twitter.com/kenshir0f) | UI Design / Frontend |
 
 ご協力に感謝です！！！
 
