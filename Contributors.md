@@ -10,7 +10,7 @@
 |[Hiroaki Ishii](https://twitter.com/hiroishi0422) | Translation |
 |[osoken](https://github.com/osoken) | Coding |
 |[yokinist](https://github.com/yokinist) | Frontend |
-|[Hiroki Komamiya(Yahoo Japan Corp)](https://github.com/hkomamiy) | Data visualization(Design) / Coding |
+|[Hiroki Komamiya(Yahoo Japan Corp)](https://github.com/hkomamiy) | Data Visualization(Design) / Coding |
 
 ご協力に感謝です！！！
 
