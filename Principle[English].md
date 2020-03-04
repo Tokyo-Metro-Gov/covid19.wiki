@@ -30,5 +30,5 @@ version 1.0, 2020/3/3
 ## Build with people
 
 * We will work together not only with Tokyo Metropolitan Government but also with any others who want to contribute.
-* We will welcome any volunteers' contributions.
+* We will welcome any citizens' contributions.
 * We will continue improving this website with someone who needs information.
