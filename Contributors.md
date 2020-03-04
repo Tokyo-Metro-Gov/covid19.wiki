@@ -11,6 +11,7 @@
 |[osoken](https://github.com/osoken) | Coding |
 |[yokinist](https://github.com/yokinist) | Frontend |
 |[Hiroki Komamiya(Yahoo Japan Corp)](https://github.com/hkomamiy) | Data Visualization(Design) / Coding |
+|[Yuichi Nakamura（Yahoo! JAPAN Corp.）](https://twitter.com/sonatax) | Frontend |
 
 ご協力に感謝です！！！
 
