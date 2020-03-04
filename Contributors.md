@@ -13,6 +13,7 @@
 |[Hiroki Komamiya(Yahoo Japan Corp)](https://github.com/hkomamiy) | Data Visualization(Design) / Coding |
 |[Yuichi Nakamura（Yahoo! JAPAN Corp.）](https://twitter.com/sonatax) | Frontend |
 |Akane Suzuki | Translation |
+|[ocean3fish（Code for YOKOHAMA）](https://twitter.com/Shishamous) | Data Steward |
 ご協力に感謝です！！！
 
 ![nyan](https://i.gyazo.com/f04e7468ea6e4bb6e87f6817fea980f9.gif)
