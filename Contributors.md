@@ -16,6 +16,7 @@
 |[ocean3fish（Code for YOKOHAMA）](https://twitter.com/Shishamous) | Data Steward |
 |[Hayashi Noriko（Code for INZAI / Iinfosign, Inc.）](https://twitter.com/forestgtree) | Flow page Design |
 |[potato4d / Takuma HANATANI (LINE / ElevenBack LLC.)](https://twitter.com/potato4d)| Frontend / OSS Community Triage |
+|[daitasu(Code for Japan / STORES.jp)](https://twitter.com/daitasu)| Frontend |
 ご協力に感謝です！！！
 
 ![nyan](https://i.gyazo.com/f04e7468ea6e4bb6e87f6817fea980f9.gif)
