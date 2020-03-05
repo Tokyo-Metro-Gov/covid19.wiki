@@ -9,5 +9,5 @@ This is a repository of the covid-19 response site of Tokyo Metropolitan Governm
 
 # English
 
-* [Principle](en/Principle)
-* [How to Contribute](en/How-to-contribute))
+* [Principle](en_Principle)
+* [How to Contribute](en_How-to-contribute))
