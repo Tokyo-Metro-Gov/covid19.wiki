@@ -1,3 +1,6 @@
+# This page has been moved to [here](https://github.com/tokyo-metropolitan-gov/covid19/blob/development/.github/CONTRIBUTING_EN.md)
+
+<!--
 # How to contribute
 
 Contributors, thank you for participating in this project!
@@ -31,3 +34,4 @@ This page shows how you can contribute to the development of this site.
 * [Design](https://www.figma.com/file/V7vt80p2gauhdgTZeVNbgj/UI%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3?node-id=121%3A156)
 
 Updates to this Wiki are also welcome!
+-->
