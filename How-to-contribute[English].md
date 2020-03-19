@@ -1,4 +1,4 @@
-# This page has been moved to [here](https://github.com/tokyo-metropolitan-gov/covid19/blob/development/.github/CONTRIBUTING_EN.md)
+# This page has been moved to [here](https://github.com/tokyo-metropolitan-gov/covid19/blob/development/docs/en/CONTRIBUTING.md)
 
 <!--
 # How to contribute
